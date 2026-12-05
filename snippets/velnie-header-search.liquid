@@ -1,0 +1,52 @@
+{% doc %}
+  Inline Macorner-style search bar for the Velnie header.
+
+  @param {string} input_id - Unique ID for the search input.
+{% enddoc %}
+
+<div class="velnie-header-search small-hide medium-hide">
+  {%- if settings.predictive_search_enabled -%}
+    <predictive-search class="velnie-header-search__predictive" data-loading-text="{{ 'accessibility.loading' | t }}">
+  {%- endif -%}
+  <form action="{{ routes.search_url }}" method="get" role="search" class="velnie-header-search__form">
+    <label class="visually-hidden" for="{{ input_id }}">{{ 'general.search.search' | t }}</label>
+    <input
+      id="{{ input_id }}"
+      class="velnie-header-search__input"
+      type="search"
+      name="q"
+      value="{{ search.terms | escape }}"
+      placeholder="Find the perfect personalized gift"
+      {%- if settings.predictive_search_enabled -%}
+        role="combobox"
+        aria-expanded="false"
+        aria-owns="predictive-search-results-{{ input_id }}"
+        aria-controls="predictive-search-results-{{ input_id }}"
+        aria-haspopup="listbox"
+        aria-autocomplete="list"
+        autocorrect="off"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+      {%- endif -%}
+    >
+    <input type="hidden" name="options[prefix]" value="last">
+    <button type="submit" class="velnie-header-search__button" aria-label="{{ 'general.search.search' | t }}">
+      <span class="svg-wrapper">
+        {{- 'icon-search.svg' | inline_asset_content -}}
+      </span>
+    </button>
+  </form>
+  {%- if settings.predictive_search_enabled -%}
+      <div
+        class="predictive-search predictive-search--header velnie-header-search__results"
+        tabindex="-1"
+        data-predictive-search
+        id="predictive-search-results-{{ input_id }}"
+      >
+        {%- render 'loading-spinner', class: 'predictive-search__loading-state' -%}
+      </div>
+      <span class="predictive-search-status visually-hidden" role="status" aria-hidden="true"></span>
+    </predictive-search>
+  {%- endif -%}
+</div>

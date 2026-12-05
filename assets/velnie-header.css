@@ -1,4 +1,4 @@
-/* Velnie header — 2 rows: logo+icons / full-width menu */
+/* Velnie header — 2 rows + Macorner-style center search */
 
 .header-wrapper {
   background-color: #ffffff;
@@ -28,27 +28,120 @@
   height: auto !important;
 }
 
+/* Center search bar */
+.velnie-header-search {
+  display: none;
+}
+
+.velnie-header-search__form {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 4.6rem;
+  border: 1.5px solid #1c100e;
+  border-radius: 999px;
+  background: #fff;
+  padding: 0.35rem 0.35rem 0.35rem 1.6rem;
+}
+
+.velnie-header-search__input {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #1c100e;
+  font-size: 1.35rem;
+  line-height: 1.3;
+  padding: 0.6rem 1rem 0.6rem 0;
+}
+
+.velnie-header-search__input::placeholder {
+  color: rgba(28, 16, 14, 0.45);
+}
+
+.velnie-header-search__button {
+  flex: 0 0 auto;
+  width: 3.8rem;
+  height: 3.8rem;
+  border: 0;
+  border-radius: 999px;
+  background: #6b2b2b;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.velnie-header-search__button:hover {
+  background: #572222;
+}
+
+.velnie-header-search__button .svg-wrapper,
+.velnie-header-search__button .svg-wrapper svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.velnie-header-search__button .svg-wrapper svg {
+  fill: currentColor;
+}
+
+.velnie-header-search__predictive {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.velnie-header-search__results {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 0.6rem);
+  z-index: 5;
+}
+
 @media screen and (min-width: 990px) {
   .header--top-left {
     grid-template-areas:
-      'heading icons'
-      'navigation navigation';
-    grid-template-columns: 1fr auto;
-    column-gap: 2rem;
-    row-gap: 0.6rem;
+      'heading search icons'
+      'navigation navigation navigation';
+    grid-template-columns: auto minmax(22rem, 1fr) auto;
+    column-gap: 2.4rem;
+    row-gap: 0.8rem;
     align-items: center;
   }
 
   .header--top-left .header__heading,
   .header--top-left .header__heading-link {
     justify-self: start;
+    grid-area: heading;
+  }
+
+  .header--top-left .velnie-header-search {
+    display: block;
+    grid-area: search;
+    width: 100%;
+    max-width: 72rem;
+    justify-self: stretch;
   }
 
   .header--top-left .header__icons {
     justify-self: end;
+    grid-area: icons;
+  }
+
+  /* Hide modal search icons on desktop — center bar replaces them */
+  .header--top-left > .header__search,
+  .header--top-left .header__icons .header__search {
+    display: none;
   }
 
   .header--top-left .header__inline-menu {
+    grid-area: navigation;
     grid-column: 1 / -1;
     justify-self: stretch;
     margin-left: 0 !important;
@@ -103,7 +196,7 @@
   }
 
   .header--top-left {
-    padding-top: 0.9rem !important;
+    padding-top: 1rem !important;
     padding-bottom: 0.5rem !important;
   }
 }
@@ -124,5 +217,9 @@
 
   .header__heading-logo {
     max-width: 110px;
+  }
+
+  .velnie-header-search {
+    display: none !important;
   }
 }
