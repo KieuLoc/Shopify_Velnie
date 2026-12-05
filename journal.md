@@ -23,3 +23,4 @@
 - Init git + push all lên https://github.com/KieuLoc/Shopify_Velnie.git (`main`).
 - Rule cập nhật: sau này sửa code → commit + push GitHub; deploy store → `shopify theme push -e velnie`.
 - Fix logo “Velnie” bị wrap dọc: `white-space: nowrap` + grid `max-content minmax(0,1fr) max-content`.
+- Copy từ Theme M `#192635634032`: logo `logo_dai.png` (width 140), header `top-left` + mega menu full-width bar.

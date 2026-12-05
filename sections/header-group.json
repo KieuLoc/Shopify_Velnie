@@ -44,20 +44,27 @@
     },
     "header": {
       "type": "header",
+      "custom_css": [
+        "@media (min-width: 990px) {nav > ul.list-menu {display: flex; justify-content: space-between; width: 100%; }}",
+        "@media (max-width: 989px) {.header__icon {height: auto; width: auto; padding: 0; } .icon_text {display: none; }}",
+        ".header__inline-menu {grid-column: 1 / -1; margin-top: 0; width: 100%;}",
+        ".header__heading-link {padding-left: 0;}",
+        ".header__heading-logo {max-width: 140px; height: auto;}"
+      ],
       "settings": {
-        "logo_position": "middle-left",
+        "logo_position": "top-left",
         "mobile_logo_position": "center",
         "menu": "main-menu",
-        "menu_type_desktop": "dropdown",
-        "sticky_header_type": "on-scroll-up",
+        "menu_type_desktop": "mega",
+        "sticky_header_type": "always",
         "show_line_separator": false,
         "color_scheme": "scheme-2",
         "menu_color_scheme": "scheme-2",
         "enable_country_selector": false,
         "enable_language_selector": false,
         "margin_bottom": 0,
-        "padding_top": 12,
-        "padding_bottom": 12
+        "padding_top": 16,
+        "padding_bottom": 16
       }
     }
   },

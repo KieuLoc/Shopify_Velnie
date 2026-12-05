@@ -1,4 +1,4 @@
-/* Velnie header nav — clean horizontal text bar */
+/* Velnie header — logo + full-width menu bar (from Theme M layout) */
 
 .header-wrapper {
   background-color: #f5f1ea;
@@ -8,7 +8,6 @@
   background: transparent;
 }
 
-/* Prevent shop name from stacking letter-by-letter when space is tight */
 .header__heading,
 .header__heading-link,
 .header__heading-link .h2 {
@@ -18,76 +17,91 @@
   min-width: max-content;
 }
 
+.header__heading-logo-wrapper {
+  display: inline-flex;
+  align-items: center;
+}
+
+.header__heading-logo {
+  width: auto !important;
+  max-width: 140px;
+  height: auto !important;
+}
+
 @media screen and (min-width: 990px) {
-  .header--middle-left {
-    grid-template-columns: max-content minmax(0, 1fr) max-content;
+  .header--top-left {
+    grid-template-areas:
+      'heading icons'
+      'navigation navigation';
+    grid-template-columns: 1fr auto;
     column-gap: 2rem;
+    row-gap: 0.4rem;
     align-items: center;
   }
 
-  .header--middle-left .header__heading,
-  .header--middle-left .header__heading-link {
+  .header--top-left .header__heading,
+  .header--top-left .header__heading-link {
     justify-self: start;
   }
 
-  .header--middle-left .header__inline-menu {
-    justify-self: center;
+  .header--top-left .header__inline-menu {
+    grid-column: 1 / -1;
+    justify-self: stretch;
     margin-left: 0;
-    min-width: 0;
+    margin-top: 0;
     width: 100%;
-    overflow: hidden;
   }
 
-  .header--middle-left .header__inline-menu > .list-menu--inline {
+  .header--top-left .header__inline-menu > .list-menu--inline {
     display: flex;
     flex-wrap: nowrap;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    gap: 0;
     width: 100%;
+    gap: 0;
   }
 
-  .header--middle-left .header__menu-item {
-    padding: 0.9rem 0.85rem;
+  .header--top-left .header__menu-item {
+    padding: 1rem 0.4rem;
     color: #2b2420;
-    font-size: 1.2rem;
+    font-size: 1.25rem;
     letter-spacing: 0.01em;
     font-weight: 450;
     line-height: 1.2;
     white-space: nowrap;
   }
 
-  .header--middle-left .header__menu-item span,
-  .header--middle-left .header__active-menu-item {
+  .header--top-left .header__menu-item span,
+  .header--top-left .header__active-menu-item {
     text-decoration: none !important;
   }
 
-  .header--middle-left .header__menu-item:hover {
+  .header--top-left .header__menu-item:hover {
     color: #6b2b2b;
   }
 
-  .header--middle-left .header__menu-item:hover span {
+  .header--top-left .header__menu-item:hover span {
     text-decoration: none !important;
   }
 
-  .header--middle-left details[open] > .header__menu-item {
+  .header--top-left details[open] > .header__menu-item {
     text-decoration: none;
     color: #6b2b2b;
   }
 
-  .header--middle-left .header__menu-item .icon-caret {
-    right: 0.2rem;
+  .header--top-left .header__menu-item .icon-caret {
+    right: 0.1rem;
     width: 0.9rem;
   }
 
-  .header--middle-left summary.list-menu__item {
-    padding-right: 2.2rem;
+  .header--top-left summary.list-menu__item {
+    padding-right: 2rem;
   }
-}
 
-.header__heading-link .h2,
-.header__heading-link .header__heading-logo {
-  color: #1c100e;
+  .header--top-left {
+    padding-top: 0.8rem !important;
+    padding-bottom: 0.4rem !important;
+  }
 }
 
 .header__icons .header__icon {
@@ -102,5 +116,9 @@
 @media screen and (max-width: 989px) {
   .header-wrapper {
     background-color: #f5f1ea;
+  }
+
+  .header__heading-logo {
+    max-width: 110px;
   }
 }
