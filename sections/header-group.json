@@ -46,7 +46,7 @@
       "type": "header",
       "custom_css": [
         ".header__heading-link {padding-left: 0;}",
-        ".header__heading-logo {max-width: 140px; height: auto;}"
+        ".header__heading-logo {max-width: 120px; height: auto;}"
       ],
       "settings": {
         "logo_position": "middle-left",
@@ -60,8 +60,8 @@
         "enable_country_selector": false,
         "enable_language_selector": false,
         "margin_bottom": 0,
-        "padding_top": 12,
-        "padding_bottom": 12
+        "padding_top": 16,
+        "padding_bottom": 16
       }
     }
   },

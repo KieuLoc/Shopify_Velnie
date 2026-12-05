@@ -14,7 +14,6 @@
   white-space: nowrap;
   word-break: normal;
   overflow-wrap: normal;
-  min-width: max-content;
 }
 
 .header__heading-logo-wrapper {
@@ -24,48 +23,69 @@
 
 .header__heading-logo {
   width: auto !important;
-  max-width: 140px;
+  max-width: 120px;
   height: auto !important;
 }
 
 @media screen and (min-width: 990px) {
   .header--middle-left {
     grid-template-areas: 'heading navigation icons';
-    grid-template-columns: max-content minmax(0, 1fr) max-content;
-    column-gap: 2.4rem;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    column-gap: 3.2rem;
     align-items: center;
   }
 
+  /* Keep logo clear of menu overflow */
   .header--middle-left .header__heading,
   .header--middle-left .header__heading-link {
     justify-self: start;
+    position: relative;
+    z-index: 3;
+    background: #ffffff;
+    padding-right: 0.8rem;
+    margin: 0;
+    min-width: 0;
   }
 
   .header--middle-left .header__inline-menu {
-    justify-self: center;
-    margin-left: 0;
+    justify-self: stretch;
+    margin-left: 0 !important;
     margin-top: 0;
     min-width: 0;
     width: 100%;
+    max-width: 100%;
+    overflow: hidden;
   }
 
   .header--middle-left .header__inline-menu > .list-menu--inline {
     display: flex;
     flex-wrap: nowrap;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     width: 100%;
-    gap: 0.15rem 0.35rem;
+    max-width: 100%;
+    gap: 0.6rem 1rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  .header--middle-left .header__inline-menu > .list-menu--inline > li {
+    flex: 0 1 auto;
+    min-width: 0;
   }
 
   .header--middle-left .header__icons {
     justify-self: end;
+    position: relative;
+    z-index: 3;
+    background: #ffffff;
+    padding-left: 0.8rem;
   }
 
   .header--middle-left .header__menu-item {
-    padding: 0.85rem 0.85rem;
+    padding: 0.9rem 0.35rem;
     color: #2b2420;
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     letter-spacing: 0.01em;
     font-weight: 450;
     line-height: 1.2;
@@ -91,12 +111,12 @@
   }
 
   .header--middle-left .header__menu-item .icon-caret {
-    right: 0.1rem;
-    width: 0.9rem;
+    right: 0;
+    width: 0.85rem;
   }
 
   .header--middle-left summary.list-menu__item {
-    padding-right: 2rem;
+    padding-right: 1.5rem;
   }
 }
 
@@ -115,6 +135,6 @@
   }
 
   .header__heading-logo {
-    max-width: 110px;
+    max-width: 100px;
   }
 }
