@@ -45,14 +45,16 @@
     "header": {
       "type": "header",
       "custom_css": [
+        "@media (min-width: 990px) {nav > ul.list-menu {display: flex; justify-content: space-between; width: 100%; }}",
+        ".header__inline-menu {grid-column: 1 / -1; margin-top: 0; width: 100%;}",
         ".header__heading-link {padding-left: 0;}",
-        ".header__heading-logo {max-width: 120px; height: auto;}"
+        ".header__heading-logo {max-width: 140px; height: auto;}"
       ],
       "settings": {
-        "logo_position": "middle-left",
+        "logo_position": "top-left",
         "mobile_logo_position": "center",
         "menu": "main-menu",
-        "menu_type_desktop": "dropdown",
+        "menu_type_desktop": "mega",
         "sticky_header_type": "always",
         "show_line_separator": false,
         "color_scheme": "scheme-1",

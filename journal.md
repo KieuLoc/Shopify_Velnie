@@ -26,3 +26,4 @@
 - Copy từ Theme M `#192635634032`: logo `logo_dai.png` (width 140), header `top-left` + mega menu full-width bar.
 - Đổi header về 1 hàng: logo trái + menu giữa + icons phải (`middle-left`).
 - Fix logo đè menu: tăng column-gap, logo width 120, menu `space-between` + overflow hidden.
+- Revert header về 2 dòng: logo+icons trên, menu full-width dưới (`top-left`).
