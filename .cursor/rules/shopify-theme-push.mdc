@@ -1,22 +1,32 @@
 ---
-description: Always push this theme repo to Velnie theme 195391947120
+description: Push Velnie theme to Shopify + GitHub Shopify_Velnie
 alwaysApply: true
 ---
 
-# Shopify push target (Velnie)
+# Velnie deploy targets
 
-This repo maps to store **velnie** theme ID **195391947120**.
-
-- Editor: https://admin.shopify.com/store/velnie/themes/195391947120/editor
+## Shopify theme
 - Store: `velnie.myshopify.com`
-- Config file: `shopify.theme.toml` → environment `velnie`
+- Theme ID: `195391947120` (Theme Redesign)
+- Editor: https://admin.shopify.com/store/velnie/themes/195391947120/editor
+- Config: `shopify.theme.toml` → environment `velnie`
 
-When the user asks to push/deploy/upload theme:
+When user asks to push/deploy theme to Shopify:
 
 ```bash
 shopify theme push -e velnie
 ```
 
-If the theme is live and CLI blocks, add `--allow-live` only after confirming.
+Add `--allow-live` only if needed/confirmed.
 
-Do not push to a different theme ID unless the user explicitly changes the target.
+## GitHub repo
+- Remote: https://github.com/KieuLoc/Shopify_Velnie.git
+- Branch: `main`
+
+After code changes (unless user says otherwise):
+
+1. `git add` relevant files
+2. `git commit` with a clear message
+3. `git push origin main`
+
+Do not push to a different Shopify theme ID or GitHub repo unless the user explicitly changes the target.

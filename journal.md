@@ -20,3 +20,5 @@
 - User hỏi thanh nav kiểu text ngang (New In, Best Sellers, …): làm được; chờ confirm để style GUI header + check menu Admin.
 - User confirm style header: thêm `velnie-header.css`, load trong `header.liquid`, cream bg + menu text ngang centered.
 - Push header thành công lên theme `#195391947120`.
+- Init git + push all lên https://github.com/KieuLoc/Shopify_Velnie.git (`main`).
+- Rule cập nhật: sau này sửa code → commit + push GitHub; deploy store → `shopify theme push -e velnie`.
