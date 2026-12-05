@@ -1,0 +1,11 @@
+# Velnie — default push target for this repo
+# Usage: shopify theme push -e velnie
+
+[environments.velnie]
+store = "velnie.myshopify.com"
+theme = "195391947120"
+ignore = [
+  "journal.md",
+  ".cursor/*",
+  "shopify.theme.toml"
+]

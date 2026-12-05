@@ -1,0 +1,22 @@
+# Journal
+
+## 2026-12-02
+- Kiểm tra theme export: xác nhận đây là **Dawn 16.2.0** của Shopify (`theme_author: Shopify`).
+- Folder name cho thấy đây là export từ store Velnie (`theme_export__velnie-com-theme-redesign__29NOV2026`), nên `settings_data.json` có thể đã customize theo shop.
+
+## 2026-12-05
+- Rebuild homepage theo mockup Velnie (GUI only).
+- Thêm sections: `velnie-hero`, `velnie-collection-grid`, `velnie-personalized`, `velnie-testimonials`, `velnie-steps`, `velnie-newsletter` + `assets/velnie-home.css`.
+- Cập nhật `templates/index.json`, announcement bar (rotate 3 messages), color schemes maroon/cream, footer tắt newsletter trùng.
+- Cần gán ảnh/collection/product trong Theme Editor; wishlist heart chưa làm (cần logic/app).
+
+## 2026-12-05 (tiếp)
+- User hỏi cách push theme local lên store Velnie theme ID `195391947120`.
+- Hiện có Shopify CLI `3.88.1`, chưa có git repo / `.shopify`.
+- Flow khuyến nghị: `shopify theme push --theme 195391947120` (hoặc `--unpublished` tạo bản mới).
+- User chọn **A push đè** theme `195391947120` và nhớ repo này luôn push theme đó.
+- Đã tạo `shopify.theme.toml` env `velnie` + rule `.cursor/rules/shopify-theme-push.mdc`.
+- Push thành công: theme **Theme Redesign** `#195391947120` trên `velnie.myshopify.com`.
+- User hỏi thanh nav kiểu text ngang (New In, Best Sellers, …): làm được; chờ confirm để style GUI header + check menu Admin.
+- User confirm style header: thêm `velnie-header.css`, load trong `header.liquid`, cream bg + menu text ngang centered.
+- Push header thành công lên theme `#195391947120`.

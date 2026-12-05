@@ -1,0 +1,89 @@
+/* Velnie header nav — clean horizontal text bar */
+
+.header-wrapper {
+  background-color: #f5f1ea;
+}
+
+.header-wrapper .header {
+  background: transparent;
+}
+
+@media screen and (min-width: 990px) {
+  .header--middle-left {
+    grid-template-columns: auto 1fr auto;
+    column-gap: 2.4rem;
+    align-items: center;
+  }
+
+  .header--middle-left .header__inline-menu {
+    justify-self: center;
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .header--middle-left .header__inline-menu > .list-menu--inline {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.2rem 0.4rem;
+    width: 100%;
+  }
+
+  .header--middle-left .header__menu-item {
+    padding: 0.9rem 1.1rem;
+    color: #2b2420;
+    font-size: 1.25rem;
+    letter-spacing: 0.01em;
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .header--middle-left .header__menu-item span,
+  .header--middle-left .header__active-menu-item {
+    text-decoration: none !important;
+  }
+
+  .header--middle-left .header__menu-item:hover {
+    color: #6b2b2b;
+  }
+
+  .header--middle-left .header__menu-item:hover span {
+    text-decoration: none !important;
+  }
+
+  .header--middle-left details[open] > .header__menu-item {
+    text-decoration: none;
+    color: #6b2b2b;
+  }
+
+  .header--middle-left .header__menu-item .icon-caret {
+    right: 0.2rem;
+    width: 0.9rem;
+  }
+
+  .header--middle-left summary.list-menu__item {
+    padding-right: 2.2rem;
+  }
+}
+
+.header__heading-link .h2,
+.header__heading-link .header__heading-logo {
+  color: #1c100e;
+}
+
+.header__icons .header__icon {
+  color: #2b2420;
+}
+
+.header__icon .svg-wrapper {
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+@media screen and (max-width: 989px) {
+  .header-wrapper {
+    background-color: #f5f1ea;
+  }
+}

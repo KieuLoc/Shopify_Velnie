@@ -1,0 +1,241 @@
+{
+  "sections": {
+    "velnie_hero": {
+      "type": "velnie-hero",
+      "settings": {
+        "eyebrow": "MADE FOR HER. MADE TO MEAN MORE.",
+        "heading": "Personalized gifts for life's beautiful moments.",
+        "text": "Thoughtful, custom-made pieces she'll treasure — designed for gifting, made especially for her.",
+        "button_label": "SHOP PERSONALIZED GIFTS",
+        "button_link": "shopify://collections/all",
+        "trust_1": "MADE ESPECIALLY FOR YOU",
+        "trust_2": "FREE SHIPPING ON ORDERS $75+"
+      }
+    },
+    "velnie_collections": {
+      "type": "velnie-collection-grid",
+      "blocks": {
+        "col_1": {
+          "type": "collection",
+          "settings": {
+            "title": "For Her"
+          }
+        },
+        "col_2": {
+          "type": "collection",
+          "settings": {
+            "title": "Travel Essentials"
+          }
+        },
+        "col_3": {
+          "type": "collection",
+          "settings": {
+            "title": "Home & Living"
+          }
+        },
+        "col_4": {
+          "type": "collection",
+          "settings": {
+            "title": "Accessories"
+          }
+        },
+        "col_5": {
+          "type": "collection",
+          "settings": {
+            "title": "Pills & Cases"
+          }
+        }
+      },
+      "block_order": [
+        "col_1",
+        "col_2",
+        "col_3",
+        "col_4",
+        "col_5"
+      ],
+      "settings": {
+        "title": "SHOP BY COLLECTION",
+        "card_cta": "SHOP NOW"
+      }
+    },
+    "velnie_personalized": {
+      "type": "velnie-personalized",
+      "blocks": {
+        "prod_1": {
+          "type": "product",
+          "settings": {
+            "title": "Jewelry Box",
+            "price_label": "$48.00"
+          }
+        },
+        "prod_2": {
+          "type": "product",
+          "settings": {
+            "title": "Travel Pouch",
+            "price_label": "$32.00"
+          }
+        },
+        "prod_3": {
+          "type": "product",
+          "settings": {
+            "title": "Tote Bag",
+            "price_label": "$42.00"
+          }
+        },
+        "prod_4": {
+          "type": "product",
+          "settings": {
+            "title": "Insulated Tumbler",
+            "price_label": "$36.00"
+          }
+        }
+      },
+      "block_order": [
+        "prod_1",
+        "prod_2",
+        "prod_3",
+        "prod_4"
+      ],
+      "settings": {
+        "eyebrow": "PERSONALIZED JUST FOR YOU",
+        "heading": "Create something uniquely hers",
+        "text": "Add a name, initials, or a special date — and turn everyday essentials into keepsakes she'll love.",
+        "button_label": "START PERSONALIZING",
+        "button_link": "shopify://collections/all"
+      }
+    },
+    "best_sellers": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "BEST SELLERS",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 6,
+        "columns_desktop": 6,
+        "color_scheme": "scheme-1",
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "swipe_on_mobile": true,
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "velnie_testimonials": {
+      "type": "velnie-testimonials",
+      "blocks": {
+        "rev_1": {
+          "type": "review",
+          "settings": {
+            "quote": "The tote came out so pretty with her initials. She uses it every day!",
+            "author": "Emily R. — Texas"
+          }
+        },
+        "rev_2": {
+          "type": "review",
+          "settings": {
+            "quote": "Beautiful packaging and fast shipping. Gift felt really thoughtful.",
+            "author": "Jessica L. — New York"
+          }
+        },
+        "rev_3": {
+          "type": "review",
+          "settings": {
+            "quote": "Quality is amazing. The jewelry box looks expensive and personal.",
+            "author": "Amanda K. — Florida"
+          }
+        },
+        "rev_4": {
+          "type": "review",
+          "settings": {
+            "quote": "Exactly what I wanted for a bridesmaid gift. Will order again.",
+            "author": "Rachel P. — Illinois"
+          }
+        },
+        "rev_5": {
+          "type": "review",
+          "settings": {
+            "quote": "Love the travel pouch — sleek, useful, and so nicely personalized.",
+            "author": "Olivia S. — Washington"
+          }
+        }
+      },
+      "block_order": [
+        "rev_1",
+        "rev_2",
+        "rev_3",
+        "rev_4",
+        "rev_5"
+      ],
+      "settings": {
+        "heading": "Real reviews from happy customers",
+        "rating_label": "4.9 average rating"
+      }
+    },
+    "velnie_steps": {
+      "type": "velnie-steps",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "bag",
+            "label": "CHOOSE",
+            "text": "Pick your favorite product from our curated collection."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "pencil",
+            "label": "PERSONALIZE",
+            "text": "Add a name, initial or date to make it uniquely hers."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "label": "WE CREATE",
+            "text": "We craft with care and deliver to your door."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ],
+      "settings": {
+        "heading": "Make It Personal in 3 Easy Steps"
+      }
+    },
+    "velnie_newsletter": {
+      "type": "velnie-newsletter",
+      "settings": {
+        "heading": "Be the first to know",
+        "placeholder": "Enter your email",
+        "button_label": "SIGN ME UP"
+      }
+    }
+  },
+  "order": [
+    "velnie_hero",
+    "velnie_collections",
+    "velnie_personalized",
+    "best_sellers",
+    "velnie_testimonials",
+    "velnie_steps",
+    "velnie_newsletter"
+  ]
+}
