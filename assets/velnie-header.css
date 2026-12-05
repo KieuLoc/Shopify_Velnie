@@ -210,6 +210,57 @@
   height: 2.2rem;
 }
 
+/* Sign in + Cart like Macorner */
+.velnie-header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.velnie-header-action {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.55rem;
+  width: auto !important;
+  height: auto !important;
+  padding: 0.2rem 0 !important;
+  text-decoration: none !important;
+  color: #2b2420 !important;
+  position: relative;
+}
+
+.velnie-header-action__label {
+  font-size: 1.35rem;
+  line-height: 1;
+  font-weight: 450;
+  white-space: nowrap;
+}
+
+.velnie-header-action .svg-wrapper,
+.velnie-header-action .svg-wrapper svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.velnie-header-action .cart-count-bubble {
+  top: -0.55rem;
+  right: -0.85rem;
+  left: auto;
+  bottom: auto;
+  min-width: 1.7rem;
+  height: 1.7rem;
+  background-color: #6b2b2b;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.7rem;
+}
+
+.velnie-header-action .cart-count-bubble--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 @media screen and (max-width: 989px) {
   .header-wrapper {
     background-color: #ffffff;

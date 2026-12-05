@@ -28,3 +28,4 @@
 - Fix logo đè menu: tăng column-gap, logo width 120, menu `space-between` + overflow hidden.
 - Revert header về 2 dòng: logo+icons trên, menu full-width dưới (`top-left`).
 - Thêm thanh search pill giữa header kiểu Macorner (`velnie-header-search`).
+- Sign in + Cart: icon kèm chữ, badge đỏ luôn hiện (kể cả 0).
