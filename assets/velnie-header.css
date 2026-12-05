@@ -8,17 +8,34 @@
   background: transparent;
 }
 
+/* Prevent shop name from stacking letter-by-letter when space is tight */
+.header__heading,
+.header__heading-link,
+.header__heading-link .h2 {
+  white-space: nowrap;
+  word-break: normal;
+  overflow-wrap: normal;
+  min-width: max-content;
+}
+
 @media screen and (min-width: 990px) {
   .header--middle-left {
-    grid-template-columns: auto 1fr auto;
-    column-gap: 2.4rem;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    column-gap: 2rem;
     align-items: center;
+  }
+
+  .header--middle-left .header__heading,
+  .header--middle-left .header__heading-link {
+    justify-self: start;
   }
 
   .header--middle-left .header__inline-menu {
     justify-self: center;
     margin-left: 0;
+    min-width: 0;
     width: 100%;
+    overflow: hidden;
   }
 
   .header--middle-left .header__inline-menu > .list-menu--inline {
@@ -26,14 +43,14 @@
     flex-wrap: nowrap;
     justify-content: center;
     align-items: center;
-    gap: 0.2rem 0.4rem;
+    gap: 0;
     width: 100%;
   }
 
   .header--middle-left .header__menu-item {
-    padding: 0.9rem 1.1rem;
+    padding: 0.9rem 0.85rem;
     color: #2b2420;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     letter-spacing: 0.01em;
     font-weight: 450;
     line-height: 1.2;
