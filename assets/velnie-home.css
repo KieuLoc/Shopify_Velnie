@@ -28,6 +28,7 @@
   min-height: 68vh;
   display: flex;
   align-items: center;
+  justify-content: flex-start;
   overflow: hidden;
   color: #fff;
   background: #2b1d1a;
@@ -46,15 +47,25 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(28, 16, 14, 0.55) 0%, rgba(28, 16, 14, 0.18) 55%, rgba(28, 16, 14, 0.05) 100%);
+  background: linear-gradient(90deg, rgba(28, 16, 14, 0.62) 0%, rgba(28, 16, 14, 0.28) 42%, rgba(28, 16, 14, 0.05) 100%);
+}
+
+.velnie-hero > .page-width {
+  width: 100%;
+  margin-left: 0;
+  margin-right: auto;
+  padding-left: clamp(1.6rem, 4vw, 4rem);
+  padding-right: 1.6rem;
 }
 
 .velnie-hero__content {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 56rem;
-  padding: 6rem 0;
+  max-width: 48rem;
+  margin: 0;
+  padding: 5rem 0;
+  text-align: left;
 }
 
 .velnie-hero__heading {
@@ -117,10 +128,16 @@
   .velnie-hero {
     min-height: 78vh;
     align-items: flex-end;
+    justify-content: flex-start;
+  }
+
+  .velnie-hero > .page-width {
+    padding-left: 1.6rem;
   }
 
   .velnie-hero__content {
-    padding: 4rem 0 3.2rem;
+    padding: 3.2rem 0;
+    max-width: 100%;
   }
 
   .velnie-hero__media::after {

@@ -31,3 +31,4 @@
 - Sign in + Cart: icon kèm chữ, badge đỏ luôn hiện (kể cả 0).
 - User hỏi cách hiện sản phẩm ở Shop by Collection / Personalized: cần gán collection/product/ảnh trong Theme Editor.
 - Homepage: toàn bộ ảnh section (collections/products/steps/reviews/bestsellers) set ratio vuông 1:1.
+- Hero: kéo text + CTA sang góc trái.
