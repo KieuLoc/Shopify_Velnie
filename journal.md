@@ -33,3 +33,4 @@
 - Homepage: toàn bộ ảnh section (collections/products/steps/reviews/bestsellers) set ratio vuông 1:1.
 - Hero: kéo text + CTA sang góc trái.
 - Homepage: nền trắng; collections portrait + radius; personalized 4 cột; bestsellers vuông radius.
+- Push `index.json` ghi đè product picks Theme Editor → gắn lại collection/product handles; ignore `templates/index.json` trong `shopify.theme.toml` để không đè nữa.

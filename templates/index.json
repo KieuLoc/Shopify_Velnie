@@ -18,30 +18,35 @@
         "col_1": {
           "type": "collection",
           "settings": {
+            "collection": "for-her",
             "title": "For Her"
           }
         },
         "col_2": {
           "type": "collection",
           "settings": {
+            "collection": "travel-essentials",
             "title": "Travel Essentials"
           }
         },
         "col_3": {
           "type": "collection",
           "settings": {
+            "collection": "home-living",
             "title": "Home & Living"
           }
         },
         "col_4": {
           "type": "collection",
           "settings": {
+            "collection": "accessories",
             "title": "Accessories"
           }
         },
         "col_5": {
           "type": "collection",
           "settings": {
+            "collection": "jewelry-dish",
             "title": "Pills & Cases"
           }
         }
@@ -64,6 +69,7 @@
         "prod_1": {
           "type": "product",
           "settings": {
+            "product": "custom-name-class-of-2026-ring-tray-personalized-graduation-jewelry-dish",
             "title": "Jewelry Box",
             "price_label": "$48.00"
           }
@@ -71,6 +77,7 @@
         "prod_2": {
           "type": "product",
           "settings": {
+            "product": "sea-turtle-beach-lover-personalized-cosmetic-bag",
             "title": "Travel Pouch",
             "price_label": "$32.00"
           }
@@ -78,6 +85,7 @@
         "prod_3": {
           "type": "product",
           "settings": {
+            "product": "french-blue-toile-woodland-travel-gift-for-her-personalized-leather-tote-bag",
             "title": "Tote Bag",
             "price_label": "$42.00"
           }
@@ -85,6 +93,7 @@
         "prod_4": {
           "type": "product",
           "settings": {
+            "product": "sunflower-daisy-flower-lover-gift-personalized-40oz-tumbler",
             "title": "Insulated Tumbler",
             "price_label": "$36.00"
           }
@@ -112,7 +121,7 @@
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "all",
+        "collection": "most-loved-gifts",
         "products_to_show": 6,
         "columns_desktop": 6,
         "color_scheme": "scheme-1",

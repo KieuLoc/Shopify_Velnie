@@ -19,6 +19,8 @@ shopify theme push -e velnie
 
 Add `--allow-live` only if needed/confirmed.
 
+**CRITICAL:** Do NOT push `templates/index.json`, `config/settings_data.json`, or `*-group.json` after the merchant assigns products/collections in Theme Editor — that overwrites their picks. Default ignore is in `shopify.theme.toml`. Only push those files when the user explicitly asks to sync homepage JSON.
+
 ## GitHub repo
 - Remote: https://github.com/KieuLoc/Shopify_Velnie.git
 - Branch: `main`

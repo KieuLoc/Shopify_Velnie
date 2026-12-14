@@ -1,5 +1,8 @@
 # Velnie — default push target for this repo
 # Usage: shopify theme push -e velnie
+#
+# IMPORTANT: ignore homepage JSON + settings so Theme Editor
+# product/collection picks are NOT overwritten by CSS pushes.
 
 [environments.velnie]
 store = "velnie.myshopify.com"
@@ -7,5 +10,9 @@ theme = "195391947120"
 ignore = [
   "journal.md",
   ".cursor/*",
-  "shopify.theme.toml"
+  "shopify.theme.toml",
+  "templates/index.json",
+  "config/settings_data.json",
+  "sections/header-group.json",
+  "sections/footer-group.json"
 ]
