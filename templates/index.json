@@ -3,6 +3,7 @@
     "velnie_hero": {
       "type": "velnie-hero",
       "settings": {
+        "image": "shopify://shop_images/banner.png",
         "eyebrow": "MADE FOR HER. MADE TO MEAN MORE.",
         "heading": "Personalized gifts for life's beautiful moments.",
         "text": "Thoughtful, custom-made pieces she'll treasure — designed for gifting, made especially for her.",
