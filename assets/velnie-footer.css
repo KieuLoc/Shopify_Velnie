@@ -27,6 +27,11 @@
   color: #fff;
 }
 
+.velnie-footer__newsletter > .page-width {
+  max-width: none;
+  width: 100%;
+}
+
 .velnie-footer__newsletter-inner {
   display: flex;
   align-items: center;

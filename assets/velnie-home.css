@@ -557,11 +557,26 @@
 .velnie-steps {
   padding: 3.2rem 0 2.8rem;
   background: #ffffff;
+  width: 100%;
+}
+
+.velnie-steps__wrap {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 1.5rem;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 750px) {
+  .velnie-steps__wrap {
+    padding: 0 5rem;
+  }
 }
 
 .velnie-steps__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(14rem, 22%);
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20%);
   gap: 2.8rem;
   align-items: center;
   width: 100%;
