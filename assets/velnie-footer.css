@@ -25,10 +25,6 @@
 .velnie-footer__newsletter {
   background: var(--vf-maroon);
   color: #fff;
-}
-
-.velnie-footer__newsletter > .page-width {
-  max-width: none;
   width: 100%;
 }
 
@@ -37,51 +33,66 @@
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
-  padding: 1.6rem 0;
-  flex-wrap: wrap;
+  padding: 1.8rem 0;
+  flex-wrap: nowrap;
 }
 
 .velnie-footer__newsletter-copy {
-  flex: 1 1 28rem;
+  flex: 0 1 auto;
   min-width: 0;
+  max-width: 42rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .velnie-footer__newsletter-heading {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.3rem !important;
+  padding: 0;
   font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.2rem, 2.4vw, 2.8rem);
   font-weight: 500;
   font-style: italic;
-  line-height: 1.2;
+  line-height: 1.15;
   color: #fff;
+  letter-spacing: normal;
+  text-transform: none;
 }
 
 .velnie-footer__newsletter-text {
-  margin: 0;
+  margin: 0 !important;
   font-size: 1.25rem;
-  line-height: 1.45;
+  line-height: 1.4;
   color: rgba(255, 255, 255, 0.88);
 }
 
 .velnie-footer__form {
   display: flex;
-  align-items: stretch;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 0.8rem;
   flex: 1 1 36rem;
   max-width: 52rem;
-  margin-left: auto;
+  margin: 0 0 0 auto;
+  min-width: 0;
+}
+
+.velnie-footer__form > input[type='hidden'] {
+  display: none;
 }
 
 .velnie-footer__email {
   flex: 1 1 auto;
-  min-width: 0;
+  min-width: 12rem;
   height: 4.6rem;
+  margin: 0;
   padding: 0 1.4rem;
   border: 0;
   border-radius: 0.35rem;
   background: #fff;
   color: #222;
   font-size: 1.3rem;
+  line-height: 4.6rem;
 }
 
 .velnie-footer__email::placeholder {
@@ -91,6 +102,7 @@
 .velnie-footer__submit {
   flex: 0 0 auto;
   height: 4.6rem;
+  margin: 0;
   padding: 0 1.8rem;
   border: 1px solid rgba(255, 255, 255, 0.85);
   border-radius: 0.35rem;
@@ -102,6 +114,7 @@
   text-transform: uppercase;
   cursor: pointer;
   white-space: nowrap;
+  line-height: 1;
 }
 
 .velnie-footer__submit:hover {
@@ -109,8 +122,8 @@
 }
 
 .velnie-footer__form-message {
-  width: 100%;
-  margin: 0.6rem 0 0;
+  flex: 1 0 100%;
+  margin: 0;
   font-size: 1.2rem;
   color: #fff;
 }
@@ -325,13 +338,18 @@
   .velnie-footer__newsletter-inner {
     padding: 2rem 0;
     flex-direction: column;
+    flex-wrap: wrap;
     align-items: stretch;
+  }
+
+  .velnie-footer__newsletter-copy {
+    max-width: none;
   }
 
   .velnie-footer__form {
     margin-left: 0;
     max-width: none;
-    flex-direction: column;
+    flex-direction: row;
   }
 
   .velnie-footer__submit {

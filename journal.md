@@ -52,4 +52,5 @@
 - Steps layout lại theo mockup: grid 3 cột + mũi tên, icon căn giữa theo text, ảnh ~22% phải; newsletter padding gần mockup.
 - Steps: title căn giữa chỉ trên khối 1–2–3 (không tính ảnh); ảnh chữ nhật thấp 16:10.
 - Steps: bỏ `page-width` max — full ngang màn hình (padding cạnh) như bar newsletter.
+- Fix newsletter bar bị lệch dọc sau full-width: revert override max-width, căn giữa copy + form, nowrap desktop.
 - Pull full theme từ Velnie `#195391947120` (không dùng `-e` để lấy cả `templates/index.json` + `settings_data.json` với product picks Theme Editor). Push sau này vẫn `shopify theme push -e velnie` (ignore JSON) để không đè sản phẩm.
