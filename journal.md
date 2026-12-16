@@ -34,3 +34,13 @@
 - Hero: kéo text + CTA sang góc trái.
 - Homepage: nền trắng; collections portrait + radius; personalized 4 cột; bestsellers vuông radius.
 - Push `index.json` ghi đè product picks Theme Editor → gắn lại collection/product handles; ignore `templates/index.json` trong `shopify.theme.toml` để không đè nữa.
+- Hero mất ảnh → gắn lại `shopify://shop_images/banner.png` từ Theme M.
+
+## 2026-12-15
+- Real reviews: giảm khoảng trống trên (padding + bỏ margin `.section + .section`).
+- Reviews carousel: bỏ `overflow-x` scroll trên track; chuyển sang `translateX` theo nút mũi tên; ảnh wrap `overflow:hidden` + `pointer-events:none` để không dính scroll riêng trên ảnh.
+- Pull `templates/index.json` + `config/settings_data.json` từ theme Velnie `#195391947120` để giữ product/collection picks Theme Editor (không để local đè mất).
+
+## 2026-12-16
+- Collection cards (For Her…): title màu trắng + font Cormorant Garamond italic; CTA trắng; overlay tối hơn chút cho dễ đọc.
+- Pull full theme từ Velnie `#195391947120` (không dùng `-e` để lấy cả `templates/index.json` + `settings_data.json` với product picks Theme Editor). Push sau này vẫn `shopify theme push -e velnie` (ignore JSON) để không đè sản phẩm.
