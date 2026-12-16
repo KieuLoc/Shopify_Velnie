@@ -23,12 +23,14 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8h12l-1 11H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M4 8h16"/></svg>
               {%- endcase -%}
             </div>
-            {%- if block.settings.label != blank -%}
-              <p class="velnie-steps__label">{{ forloop.index }}. {{ block.settings.label | escape }}</p>
-            {%- endif -%}
-            {%- if block.settings.text != blank -%}
-              <p class="velnie-steps__text">{{ block.settings.text | escape }}</p>
-            {%- endif -%}
+            <div class="velnie-steps__copy">
+              {%- if block.settings.label != blank -%}
+                <p class="velnie-steps__label">{{ forloop.index }}. {{ block.settings.label | escape }}</p>
+              {%- endif -%}
+              {%- if block.settings.text != blank -%}
+                <p class="velnie-steps__text">{{ block.settings.text | escape }}</p>
+              {%- endif -%}
+            </div>
           </li>
         {%- endfor -%}
       </ol>
