@@ -47,4 +47,5 @@
 - Bỏ newsletter homepage trùng (`velnie-newsletter` không render nữa); chỉ giữ bar trong footer.
 - Steps phía trên newsletter: layout ngang 3 cột + mũi tên → + title uppercase center + ảnh phải (theo mockup).
 - Revert slim newsletter (nhầm phần); siết gọn section **Make It Personal in 3 Easy Steps** (padding/icon/ảnh thấp hơn).
+- User nhắc: mỗi lần sửa → push GitHub `KieuLoc/Shopify_Velnie` (`main`). Đã push nốt `velnie-testimonials.liquid`.
 - Pull full theme từ Velnie `#195391947120` (không dùng `-e` để lấy cả `templates/index.json` + `settings_data.json` với product picks Theme Editor). Push sau này vẫn `shopify theme push -e velnie` (ignore JSON) để không đè sản phẩm.
