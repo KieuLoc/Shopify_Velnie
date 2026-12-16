@@ -1,7 +1,7 @@
 {{ 'velnie-home.css' | asset_url | stylesheet_tag }}
 
 <section class="velnie-reviews" id="VelnieReviews-{{ section.id }}">
-  <div class="page-width">
+  <div class="velnie-full">
     <div class="velnie-reviews__header">
       {%- if section.settings.heading != blank -%}
         <h2 class="velnie-reviews__heading">{{ section.settings.heading | escape }}</h2>

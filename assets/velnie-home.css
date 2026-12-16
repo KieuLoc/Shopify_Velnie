@@ -1,5 +1,23 @@
 /* Velnie homepage — layout helpers for custom sections */
 
+/* Near full-bleed content (match steps / newsletter edges) */
+.velnie-full {
+  width: 100%;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 750px) {
+  .velnie-full {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+}
+
 .velnie-eyebrow {
   margin: 0 0 1rem;
   font-size: 1.1rem;
@@ -360,6 +378,22 @@
 #shopify-section-best_sellers,
 [id*='__best_sellers'] {
   background: #ffffff;
+}
+
+#shopify-section-best_sellers .page-width,
+[id*='__best_sellers'] .page-width {
+  max-width: none !important;
+  width: 100%;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media screen and (min-width: 750px) {
+  #shopify-section-best_sellers .page-width,
+  [id*='__best_sellers'] .page-width {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
 }
 
 #shopify-section-best_sellers .collection,
