@@ -55,4 +55,5 @@
 - Fix newsletter bar bị lệch dọc sau full-width: revert override max-width, căn giữa copy + form, nowrap desktop.
 - Homepage: collections + personalized + reviews + bestsellers kéo gần full ngang (`.velnie-full`).
 - Collection cards: aspect `4/3` chữ nhật thấp (không còn 3/4 cao) theo mẫu SHOP BY COLLECTION.
+- Bestsellers: override `.page-width-desktop` (Dawn grid) để gần full ngang như sections khác.
 - Pull full theme từ Velnie `#195391947120` (không dùng `-e` để lấy cả `templates/index.json` + `settings_data.json` với product picks Theme Editor). Push sau này vẫn `shopify theme push -e velnie` (ignore JSON) để không đè sản phẩm.
