@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "velnie_hero": {
@@ -20,35 +29,40 @@
           "type": "collection",
           "settings": {
             "collection": "for-her",
-            "title": "For Her"
+            "title": "For Her",
+            "link": ""
           }
         },
         "col_2": {
           "type": "collection",
           "settings": {
             "collection": "travel-essentials",
-            "title": "Travel Essentials"
+            "title": "Travel Essentials",
+            "link": ""
           }
         },
         "col_3": {
           "type": "collection",
           "settings": {
             "collection": "home-living",
-            "title": "Home & Living"
+            "title": "Home & Living",
+            "link": ""
           }
         },
         "col_4": {
           "type": "collection",
           "settings": {
             "collection": "accessories",
-            "title": "Accessories"
+            "title": "Accessories",
+            "link": ""
           }
         },
         "col_5": {
           "type": "collection",
           "settings": {
             "collection": "jewelry-dish",
-            "title": "Pills & Cases"
+            "title": "Pills & Cases",
+            "link": ""
           }
         }
       },
@@ -117,20 +131,19 @@
     "best_sellers": {
       "type": "featured-collection",
       "settings": {
+        "collection": "new-at-velnie",
+        "products_to_show": 6,
         "title": "BESTSELLERS",
         "heading_size": "h2",
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "most-loved-gifts",
-        "products_to_show": 6,
         "columns_desktop": 6,
-        "color_scheme": "scheme-1",
+        "enable_desktop_slider": false,
         "full_width": false,
         "show_view_all": false,
         "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": true,
+        "color_scheme": "scheme-1",
         "image_ratio": "square",
         "image_shape": "default",
         "show_secondary_image": true,
@@ -138,6 +151,7 @@
         "show_rating": true,
         "quick_add": "none",
         "columns_mobile": "2",
+        "swipe_on_mobile": true,
         "padding_top": 56,
         "padding_bottom": 56
       }
@@ -230,14 +244,6 @@
         "heading": "Make It Personal in 3 Easy Steps"
       }
     },
-    "velnie_newsletter": {
-      "type": "velnie-newsletter",
-      "settings": {
-        "heading": "Be the first to know",
-        "placeholder": "Enter your email",
-        "button_label": "SIGN ME UP"
-      }
-    }
   },
   "order": [
     "velnie_hero",
@@ -245,7 +251,6 @@
     "velnie_personalized",
     "best_sellers",
     "velnie_testimonials",
-    "velnie_steps",
-    "velnie_newsletter"
+    "velnie_steps"
   ]
 }
