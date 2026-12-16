@@ -546,92 +546,102 @@
 }
 
 /* Steps */
+.shopify-section:has(.velnie-steps) {
+  margin-top: 0 !important;
+}
+
+.shopify-section:has(.velnie-steps) + .shopify-section {
+  margin-top: 0 !important;
+}
+
 .velnie-steps {
-  padding: 5rem 0;
+  padding: 3.5rem 0 2.5rem;
   background: #ffffff;
+}
+
+.velnie-steps__heading {
+  margin: 0 0 2.8rem;
+  text-align: center;
+  font-size: clamp(1.35rem, 1.5vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #1a1a1a;
 }
 
 .velnie-steps__inner {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 26rem);
   gap: 3rem;
   align-items: center;
-}
-
-.velnie-steps__heading {
-  margin: 0 0 2.4rem;
-  font-size: clamp(2.4rem, 3vw, 3.4rem);
-  font-weight: 500;
 }
 
 .velnie-steps__list {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  gap: 2rem;
-  position: relative;
-}
-
-.velnie-steps__list::before {
-  content: '';
-  position: absolute;
-  left: 2.1rem;
-  top: 2.2rem;
-  bottom: 2.2rem;
-  width: 1px;
-  background: rgba(107, 43, 43, 0.25);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
 }
 
 .velnie-steps__item {
-  display: grid;
-  grid-template-columns: 4.4rem 1fr;
-  gap: 1.4rem;
-  align-items: start;
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.velnie-steps__arrow {
+  flex: 0 0 auto;
+  align-self: center;
+  margin-top: -2.4rem;
+  color: #b0b0b0;
+  font-size: 1.8rem;
+  line-height: 1;
+  list-style: none;
 }
 
 .velnie-steps__icon {
-  width: 4.4rem;
-  height: 4.4rem;
-  border-radius: 999px;
-  background: #fff;
-  border: 1px solid rgba(107, 43, 43, 0.2);
+  width: 4.8rem;
+  height: 4.8rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  position: relative;
-  z-index: 1;
+  color: #222;
 }
 
 .velnie-steps__icon svg {
-  width: 20px;
-  height: 20px;
-  stroke: #6b2b2b;
-  fill: none;
-  stroke-width: 1.6;
+  width: 2.8rem;
+  height: 2.8rem;
 }
 
 .velnie-steps__label {
-  margin: 0 0 0.4rem;
-  letter-spacing: 0.14em;
+  margin: 0;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  font-size: 1.2rem;
-  color: #6b2b2b;
-  font-weight: 600;
+  font-size: 1.25rem;
+  color: #1a1a1a;
+  font-weight: 700;
 }
 
 .velnie-steps__text {
   margin: 0;
-  font-size: 1.4rem;
-  line-height: 1.5;
-  max-width: 34rem;
+  font-size: 1.3rem;
+  line-height: 1.45;
+  color: #666;
+  max-width: 18rem;
 }
 
 .velnie-steps__media {
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background: #f2f2f2;
-  border-radius: 1.2rem;
+  border-radius: 0;
 }
 
 .velnie-steps__media img,
@@ -648,13 +658,25 @@
   }
 
   .velnie-steps__media {
-    max-width: 42rem;
+    max-width: 32rem;
+    margin: 0 auto;
   }
 }
 
 @media screen and (max-width: 749px) {
   .velnie-steps {
-    padding: 3.5rem 0;
+    padding: 2.5rem 0 1.5rem;
+  }
+
+  .velnie-steps__list {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+  }
+
+  .velnie-steps__arrow {
+    margin-top: 0;
+    transform: rotate(90deg);
   }
 }
 

@@ -215,7 +215,7 @@
           "settings": {
             "icon": "bag",
             "label": "CHOOSE",
-            "text": "Pick your favorite product from our curated collection."
+            "text": "Pick your favorite product from our collections."
           }
         },
         "step_2": {
@@ -223,7 +223,7 @@
           "settings": {
             "icon": "pencil",
             "label": "PERSONALIZE",
-            "text": "Add a name, initial or date to make it uniquely hers."
+            "text": "Add a name, initials or date in our easy-to-use tool."
           }
         },
         "step_3": {
@@ -231,7 +231,7 @@
           "settings": {
             "icon": "heart",
             "label": "WE CREATE",
-            "text": "We craft with care and deliver to your door."
+            "text": "We craft it with care and deliver it to your door."
           }
         }
       },
@@ -241,9 +241,9 @@
         "step_3"
       ],
       "settings": {
-        "heading": "Make It Personal in 3 Easy Steps"
+        "heading": "MAKE IT PERSONAL IN 3 EASY STEPS"
       }
-    },
+    }
   },
   "order": [
     "velnie_hero",

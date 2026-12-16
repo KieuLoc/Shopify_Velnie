@@ -2,44 +2,43 @@
 
 <section class="velnie-steps">
   <div class="page-width">
-    <div class="velnie-steps__inner">
-      <div>
-        {%- if section.settings.heading != blank -%}
-          <h2 class="velnie-steps__heading">{{ section.settings.heading | escape }}</h2>
-        {%- endif -%}
+    {%- if section.settings.heading != blank -%}
+      <h2 class="velnie-steps__heading">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
 
-        <ol class="velnie-steps__list">
-          {%- for block in section.blocks -%}
-            <li class="velnie-steps__item" {{ block.shopify_attributes }}>
-              <div class="velnie-steps__icon" aria-hidden="true">
-                {%- case block.settings.icon -%}
-                  {%- when 'pencil' -%}
-                    <svg viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16v4z"/><path d="m13 5 4 4"/></svg>
-                  {%- when 'heart' -%}
-                    <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg>
-                  {%- else -%}
-                    <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 12H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
-                {%- endcase -%}
-              </div>
-              <div>
-                {%- if block.settings.label != blank -%}
-                  <p class="velnie-steps__label">{{ block.settings.label | escape }}</p>
-                {%- endif -%}
-                {%- if block.settings.text != blank -%}
-                  <p class="velnie-steps__text">{{ block.settings.text | escape }}</p>
-                {%- endif -%}
-              </div>
-            </li>
-          {%- endfor -%}
-        </ol>
-      </div>
+    <div class="velnie-steps__inner">
+      <ol class="velnie-steps__list">
+        {%- for block in section.blocks -%}
+          {%- unless forloop.first -%}
+            <li class="velnie-steps__arrow" aria-hidden="true">→</li>
+          {%- endunless -%}
+          <li class="velnie-steps__item" {{ block.shopify_attributes }}>
+            <div class="velnie-steps__icon" aria-hidden="true">
+              {%- case block.settings.icon -%}
+                {%- when 'pencil' -%}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12.5 4.5 19 11l-9.5 9.5H3v-6.5L12.5 4.5z"/><path d="m14 6 4 4"/></svg>
+                {%- when 'heart' -%}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.4-7-9.2A4.1 4.1 0 0 1 12 7.2 4.1 4.1 0 0 1 19 10.8C19 15.6 12 20 12 20Z"/></svg>
+                {%- else -%}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8h12l-1 11H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M4 8h16"/></svg>
+              {%- endcase -%}
+            </div>
+            {%- if block.settings.label != blank -%}
+              <p class="velnie-steps__label">{{ forloop.index }}. {{ block.settings.label | escape }}</p>
+            {%- endif -%}
+            {%- if block.settings.text != blank -%}
+              <p class="velnie-steps__text">{{ block.settings.text | escape }}</p>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ol>
 
       <div class="velnie-steps__media">
         {%- if section.settings.image != blank -%}
           {{
             section.settings.image
             | image_url: width: 1200
-            | image_tag: loading: 'lazy', widths: '600, 900, 1200', sizes: '(min-width: 990px) 34vw, 90vw', alt: section.settings.heading
+            | image_tag: loading: 'lazy', widths: '600, 900, 1200', sizes: '(min-width: 990px) 28vw, 90vw', alt: section.settings.heading
           }}
         {%- else -%}
           {{ 'collection-apparel-2' | placeholder_svg_tag: 'placeholder-svg' }}
@@ -53,13 +52,13 @@
 {
   "name": "Velnie steps",
   "tag": "section",
-  "class": "section",
+  "class": "section-velnie-steps",
   "settings": [
     {
       "type": "text",
       "id": "heading",
       "label": "Heading",
-      "default": "Make It Personal in 3 Easy Steps"
+      "default": "MAKE IT PERSONAL IN 3 EASY STEPS"
     },
     {
       "type": "image_picker",
@@ -93,7 +92,7 @@
           "type": "textarea",
           "id": "text",
           "label": "Text",
-          "default": "Pick your favorite product from our curated collection."
+          "default": "Pick your favorite product from our collections."
         }
       ]
     }
@@ -107,7 +106,7 @@
           "settings": {
             "icon": "bag",
             "label": "CHOOSE",
-            "text": "Pick your favorite product from our curated collection."
+            "text": "Pick your favorite product from our collections."
           }
         },
         {
@@ -115,7 +114,7 @@
           "settings": {
             "icon": "pencil",
             "label": "PERSONALIZE",
-            "text": "Add a name, initial or date to make it uniquely hers."
+            "text": "Add a name, initials or date in our easy-to-use tool."
           }
         },
         {
@@ -123,7 +122,7 @@
           "settings": {
             "icon": "heart",
             "label": "WE CREATE",
-            "text": "We craft with care and deliver to your door."
+            "text": "We craft it with care and deliver it to your door."
           }
         }
       ]
