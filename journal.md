@@ -43,4 +43,5 @@
 
 ## 2026-12-16
 - Collection cards (For Her…): title màu trắng + font Cormorant Garamond italic; CTA trắng; overlay tối hơn chút cho dễ đọc.
+- Footer redesign theo mockup: section `velnie-footer` (newsletter maroon + 5 cột brand/SHOP/HELP/ABOUT/trust + bottom bar); `footer-group.json` trỏ sang section mới.
 - Pull full theme từ Velnie `#195391947120` (không dùng `-e` để lấy cả `templates/index.json` + `settings_data.json` với product picks Theme Editor). Push sau này vẫn `shopify theme push -e velnie` (ignore JSON) để không đè sản phẩm.

@@ -1,0 +1,353 @@
+/* Velnie footer — mockup layout */
+
+.velnie-footer {
+  --vf-maroon: #7a1f18;
+  --vf-maroon-deep: #6b1a14;
+  --vf-text: #1a1a1a;
+  --vf-muted: #5c5c5c;
+  --vf-line: rgba(0, 0, 0, 0.1);
+  margin-top: 0;
+  background: #fff;
+  color: var(--vf-text);
+  border-top: none;
+}
+
+.velnie-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.velnie-footer a:hover {
+  opacity: 0.72;
+}
+
+/* Newsletter bar */
+.velnie-footer__newsletter {
+  background: var(--vf-maroon);
+  color: #fff;
+}
+
+.velnie-footer__newsletter-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.4rem;
+  padding: 2.2rem 0;
+  flex-wrap: wrap;
+}
+
+.velnie-footer__newsletter-copy {
+  flex: 1 1 28rem;
+  min-width: 0;
+}
+
+.velnie-footer__newsletter-heading {
+  margin: 0 0 0.35rem;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.2rem, 2.4vw, 2.8rem);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.velnie-footer__newsletter-text {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.velnie-footer__form {
+  display: flex;
+  align-items: stretch;
+  gap: 0.8rem;
+  flex: 1 1 36rem;
+  max-width: 52rem;
+  margin-left: auto;
+}
+
+.velnie-footer__email {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 4.6rem;
+  padding: 0 1.4rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: #fff;
+  color: #222;
+  font-size: 1.3rem;
+}
+
+.velnie-footer__email::placeholder {
+  color: #8a8a8a;
+}
+
+.velnie-footer__submit {
+  flex: 0 0 auto;
+  height: 4.6rem;
+  padding: 0 1.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 0.35rem;
+  background: var(--vf-maroon-deep);
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.velnie-footer__submit:hover {
+  background: #5a1510;
+}
+
+.velnie-footer__form-message {
+  width: 100%;
+  margin: 0.6rem 0 0;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+/* Main columns */
+.velnie-footer__main {
+  padding: 4.5rem 0 3.5rem;
+  background: #fff;
+}
+
+.velnie-footer__grid {
+  display: grid;
+  grid-template-columns: 1.35fr repeat(3, minmax(0, 1fr)) 1.25fr;
+  gap: 2.4rem 2rem;
+  align-items: start;
+}
+
+.velnie-footer__brand-logo {
+  margin: 0 0 1.1rem;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-size: clamp(3.2rem, 3.5vw, 4.2rem);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1;
+  color: var(--vf-maroon);
+  letter-spacing: 0.01em;
+}
+
+.velnie-footer__brand-logo img {
+  display: block;
+  max-width: 14rem;
+  height: auto;
+}
+
+.velnie-footer__brand-tagline {
+  margin: 0 0 1.6rem;
+  max-width: 26rem;
+  font-size: 1.35rem;
+  line-height: 1.55;
+  color: var(--vf-muted);
+}
+
+.velnie-footer__social {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.velnie-footer__social a,
+.velnie-footer__social span {
+  display: inline-flex;
+  width: 2.2rem;
+  height: 2.2rem;
+  color: var(--vf-text);
+}
+
+.velnie-footer__social svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.velnie-footer__col-heading {
+  margin: 0 0 1.4rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vf-text);
+}
+
+.velnie-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.velnie-footer__links a {
+  font-size: 1.35rem;
+  line-height: 1.35;
+  color: var(--vf-muted);
+}
+
+.velnie-footer__trust {
+  display: grid;
+  gap: 2rem;
+}
+
+.velnie-footer__badge {
+  display: grid;
+  grid-template-columns: 3.6rem 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.velnie-footer__badge-icon {
+  width: 3.6rem;
+  height: 3.6rem;
+  color: var(--vf-text);
+}
+
+.velnie-footer__badge-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+
+.velnie-footer__badge-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.velnie-footer__badge-text {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.45;
+  color: var(--vf-muted);
+}
+
+/* Bottom bar */
+.velnie-footer__bottom {
+  border-top: 1px solid var(--vf-line);
+  padding: 1.6rem 0 2rem;
+  background: #fff;
+}
+
+.velnie-footer__bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.velnie-footer__copyright {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--vf-muted);
+}
+
+.velnie-footer__bottom-right {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+.velnie-footer__policies {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.2rem;
+  color: var(--vf-muted);
+}
+
+.velnie-footer__policies li:not(:last-child)::after {
+  content: '|';
+  margin-left: 0.8rem;
+  opacity: 0.45;
+}
+
+.velnie-footer__locale {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 1.2rem;
+  color: var(--vf-muted);
+}
+
+.velnie-footer__locale .disclosure__button,
+.velnie-footer__locale .localization-form__select {
+  min-height: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 1.2rem;
+  color: var(--vf-muted);
+}
+
+.velnie-footer__locale .localization-form {
+  margin: 0;
+  padding: 0;
+}
+
+@media screen and (max-width: 989px) {
+  .velnie-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .velnie-footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .velnie-footer__newsletter-inner {
+    padding: 2rem 0;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .velnie-footer__form {
+    margin-left: 0;
+    max-width: none;
+    flex-direction: column;
+  }
+
+  .velnie-footer__submit {
+    width: 100%;
+  }
+
+  .velnie-footer__main {
+    padding: 3.2rem 0 2.4rem;
+  }
+
+  .velnie-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+
+  .velnie-footer__bottom-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .velnie-footer__bottom-right {
+    margin-left: 0;
+  }
+}
