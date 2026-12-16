@@ -2,45 +2,47 @@
 
 <section class="velnie-steps">
   <div class="page-width">
-    {%- if section.settings.heading != blank -%}
-      <h2 class="velnie-steps__heading">{{ section.settings.heading | escape }}</h2>
-    {%- endif -%}
-
     <div class="velnie-steps__inner">
-      <ol class="velnie-steps__list">
-        {%- for block in section.blocks -%}
-          {%- unless forloop.first -%}
-            <li class="velnie-steps__arrow" aria-hidden="true">→</li>
-          {%- endunless -%}
-          <li class="velnie-steps__item" {{ block.shopify_attributes }}>
-            <div class="velnie-steps__icon" aria-hidden="true">
-              {%- case block.settings.icon -%}
-                {%- when 'pencil' -%}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12.5 4.5 19 11l-9.5 9.5H3v-6.5L12.5 4.5z"/><path d="m14 6 4 4"/></svg>
-                {%- when 'heart' -%}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.4-7-9.2A4.1 4.1 0 0 1 12 7.2 4.1 4.1 0 0 1 19 10.8C19 15.6 12 20 12 20Z"/></svg>
-                {%- else -%}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8h12l-1 11H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M4 8h16"/></svg>
-              {%- endcase -%}
-            </div>
-            <div class="velnie-steps__copy">
-              {%- if block.settings.label != blank -%}
-                <p class="velnie-steps__label">{{ forloop.index }}. {{ block.settings.label | escape }}</p>
-              {%- endif -%}
-              {%- if block.settings.text != blank -%}
-                <p class="velnie-steps__text">{{ block.settings.text | escape }}</p>
-              {%- endif -%}
-            </div>
-          </li>
-        {%- endfor -%}
-      </ol>
+      <div class="velnie-steps__content">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="velnie-steps__heading">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+
+        <ol class="velnie-steps__list">
+          {%- for block in section.blocks -%}
+            {%- unless forloop.first -%}
+              <li class="velnie-steps__arrow" aria-hidden="true">→</li>
+            {%- endunless -%}
+            <li class="velnie-steps__item" {{ block.shopify_attributes }}>
+              <div class="velnie-steps__icon" aria-hidden="true">
+                {%- case block.settings.icon -%}
+                  {%- when 'pencil' -%}
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12.5 4.5 19 11l-9.5 9.5H3v-6.5L12.5 4.5z"/><path d="m14 6 4 4"/></svg>
+                  {%- when 'heart' -%}
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.4-7-9.2A4.1 4.1 0 0 1 12 7.2 4.1 4.1 0 0 1 19 10.8C19 15.6 12 20 12 20Z"/></svg>
+                  {%- else -%}
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8h12l-1 11H7L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M4 8h16"/></svg>
+                {%- endcase -%}
+              </div>
+              <div class="velnie-steps__copy">
+                {%- if block.settings.label != blank -%}
+                  <p class="velnie-steps__label">{{ forloop.index }}. {{ block.settings.label | escape }}</p>
+                {%- endif -%}
+                {%- if block.settings.text != blank -%}
+                  <p class="velnie-steps__text">{{ block.settings.text | escape }}</p>
+                {%- endif -%}
+              </div>
+            </li>
+          {%- endfor -%}
+        </ol>
+      </div>
 
       <div class="velnie-steps__media">
         {%- if section.settings.image != blank -%}
           {{
             section.settings.image
             | image_url: width: 1200
-            | image_tag: loading: 'lazy', widths: '600, 900, 1200', sizes: '(min-width: 990px) 28vw, 90vw', alt: section.settings.heading
+            | image_tag: loading: 'lazy', widths: '600, 900, 1200', sizes: '(min-width: 990px) 22vw, 90vw', alt: section.settings.heading
           }}
         {%- else -%}
           {{ 'collection-apparel-2' | placeholder_svg_tag: 'placeholder-svg' }}

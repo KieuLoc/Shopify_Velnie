@@ -559,6 +559,18 @@
   background: #ffffff;
 }
 
+.velnie-steps__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 22%);
+  gap: 2.8rem;
+  align-items: center;
+  width: 100%;
+}
+
+.velnie-steps__content {
+  min-width: 0;
+}
+
 .velnie-steps__heading {
   margin: 0 0 2.4rem;
   text-align: center;
@@ -567,14 +579,6 @@
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: #111;
-}
-
-.velnie-steps__inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 22%;
-  gap: 2.8rem;
-  align-items: center;
-  width: 100%;
 }
 
 .velnie-steps__list {
@@ -646,9 +650,11 @@
 
 .velnie-steps__media {
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 16 / 10;
+  max-height: 14rem;
   overflow: hidden;
   background: #f0f0f0;
+  align-self: center;
 }
 
 .velnie-steps__media img,
@@ -677,7 +683,9 @@
   }
 
   .velnie-steps__media {
-    max-width: 24rem;
+    max-width: 28rem;
+    max-height: 12rem;
+    aspect-ratio: 16 / 9;
     margin: 0 auto;
   }
 }
